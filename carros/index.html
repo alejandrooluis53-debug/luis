@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Galería Profesional de Autos de Lujo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Galería exclusiva de autos de lujo con asesoramiento profesional y financiación flexible.">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Sección Introductoria -->
+<section class="intro-section">
+    <div class="container">
+        <div class="row align-items-center min-vh-100">
+            <div class="col-lg-6">
+                <div class="intro-content">
+                    <h1 class="display-4 fw-bold text-dark mb-4">Bienvenido a Galería Profesional de Autos de Lujo</h1>
+                    <p class="lead text-dark mb-4 fs-5">
+                        Tu destino exclusivo para vehículos de lujo. Descubre nuestra colección premium con asesoramiento experto y financiación flexible.
+                    </p>
+                    <div class="intro-features mb-4">
+                        <div class="feature-item d-flex align-items-center mb-3">
+                            <i class="fas fa-check-circle text-success me-3 fa-lg"></i>
+                            <span class="text-dark">Vehículos certificados y garantizados</span>
+                        </div>
+                        <div class="feature-item d-flex align-items-center mb-3">
+                            <i class="fas fa-check-circle text-success me-3 fa-lg"></i>
+                            <span class="text-dark">Asesoramiento personalizado</span>
+                        </div>
+                        <div class="feature-item d-flex align-items-center mb-3">
+                            <i class="fas fa-check-circle text-success me-3 fa-lg"></i>
+                            <span class="text-dark">Subastas exclusivas disponibles</span>
+                        </div>
+                    </div>
+                    <div class="intro-buttons">
+                        <a href="#carros" class="btn btn-primary btn-lg me-3">
+                            <i class="fas fa-car me-2"></i>Ver Vehículos
+                        </a>
+                        <a href="#subastas" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-gavel me-2"></i>Subastas
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="intro-image">
+                    <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e" alt="Autos de lujo" class="img-fluid rounded shadow-lg">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+            <i class="fas fa-car me-2"></i>
+            <span>Galería Profesional de Autos de Lujo</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                <li class="nav-item"><a class="nav-link" href="#carros">Vehículos</a></li>
+                <li class="nav-item"><a class="nav-link" href="#subastas">Subastas</a></li>
+                <li class="nav-item"><a class="nav-link" href="#precios">Precios</a></li>
+                <li class="nav-item"><a class="nav-link" href="#testimonios">Testimonios</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="inicio" class="hero-section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bold mb-4">Galería Profesional de Autos de Lujo</h1>
+                <p class="lead mb-4">Descubre una selección exclusiva de vehículos premium con especificaciones técnicas detalladas y precios competitivos. Ofrecemos asesoramiento personalizado y financiación flexible para tu próxima adquisición.</p>
+                <a href="#carros" class="btn btn-primary btn-lg me-3">Ver Vehículos</a>
+                <a href="#contacto" class="btn btn-outline-light btn-lg">Contáctanos</a>
+            </div>
+            <div class="col-lg-6">
+                <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e" alt="Autos de lujo" class="img-fluid rounded shadow">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section id="servicios" class="py-5 bg-light">
+    <div class="container">
+        <div class="row text-center mb-5">
+            <div class="col-12">
+                <h2 class="display-5 fw-bold text-dark">Nuestros Servicios</h2>
+                <p class="lead text-muted">Ofrecemos una experiencia completa en la adquisición de vehículos de lujo</p>
+            </div>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center">
+                        <i class="fas fa-shield-alt fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title fw-bold">Vehículos Certificados</h5>
+                        <p class="card-text text-muted">Todos nuestros vehículos pasan por rigurosas inspecciones y certificaciones de calidad.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center">
+                        <i class="fas fa-handshake fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title fw-bold">Asesoramiento Personalizado</h5>
+                        <p class="card-text text-muted">Nuestro equipo de expertos te guía en la selección del vehículo perfecto para ti.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body text-center">
+                        <i class="fas fa-credit-card fa-3x text-primary mb-3"></i>
+                        <h5 class="card-title fw-bold">Financiación Flexible</h5>
+                        <p class="card-text text-muted">Opciones de financiamiento adaptadas a tus necesidades y capacidad económica.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="carros" class="vehicles-section">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="display-5 fw-bold mb-3">Nuestra Colección de Vehículos</h2>
+            <p class="lead text-muted">Descubre los vehículos de lujo más exclusivos y prestigiosos del mercado</p>
+        </div>
+        <div class="row g-4">
+
+        <!-- CARRO 1 -->
+        <div class="col-md-4">
+            <div class="card text-center">
+                <img src="https://s1.cdn.autoevolution.com/images/gallery/FERRARI-488-Spider-5480_20.jpg" alt="Ferrari 488 Spider">
+                <div class="card-body">
+                    <h5 class="card-title">Ferrari 488 Spider</h5>
+                    <p class="text-success fw-bold">$330,000 USD</p>
+                    <button class="btn btn-primary ver-info" data-titulo="Ferrari 488 Spider" data-info="<ul class='list-unstyled'><li><strong>Motor:</strong> V8 Twin-Turbo</li><li><strong>Potencia:</strong> 670 HP</li><li><strong>Velocidad máxima:</strong> 330 km/h</li><li><strong>Aceleración 0-100 km/h:</strong> 3.0s</li></ul>">
+                        Ver especificaciones
+                    </button>
+                    <button class="btn btn-success comprar" data-carro="Ferrari 488 Spider">Comprar</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARRO 2 -->
+        <div class="col-md-4">
+            <div class="card text-center">
+                <img src="https://cdn.motor1.com/images/mgl/rKEwG9/s1/2025-porsche-panamera-turbo-s-e-hybrid-review.jpg" alt="Porsche Panamera">
+                <div class="card-body">
+                    <h5 class="card-title">Porsche Panamera</h5>
+                    <p class="text-success fw-bold">$95,000 USD</p>
+                    <button class="btn btn-primary ver-info" data-titulo="Porsche Panamera" data-info="<ul class='list-unstyled'><li><strong>Motor:</strong> V6 Turbo</li><li><strong>Potencia:</strong> 440 HP</li><li><strong>Aceleración 0-100 km/h:</strong> 4.1s</li><li><strong>Velocidad máxima:</strong> 295 km/h</li><li><strong>Transmisión:</strong> Automática 8 velocidades</li><li><strong>Tracción:</strong> Trasera</li></ul>">
+                        Ver especificaciones
+                    </button>
+                    <button class="btn btn-success comprar" data-carro="Porsche Panamera">Comprar</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARRO 3 -->
+        <div class="col-md-4">
+            <div class="card text-center">
+                <img src="https://www.cnet.com/a/img/resize/38c8e04e2dcbbc501911e0fc50927b3d56f42490/hub/2022/10/19/b72dadd6-cd59-4807-a029-faf2695a0645/rimac-nevera-ev-hypercar-ogi-1.jpg?auto=webp&fit=crop&height=675&width=1200" alt="Rimac Nevera">
+                <div class="card-body">
+                    <h5 class="card-title">Rimac Nevera</h5>
+                    <p class="text-success fw-bold">$55,000 USD</p>
+                    <button class="btn btn-primary ver-info" data-titulo="Rimac Nevera" data-info="<ul class='list-unstyled'><li><strong>Motor:</strong> Eléctrico</li><li><strong>Potencia:</strong> 1914 HP</li><li><strong>Aceleración 0-100 km/h:</strong> 1.85s</li><li><strong>Velocidad máxima:</strong> 352 km/h</li><li><strong>Autonomía:</strong> 547 km</li><li><strong>Batería:</strong> 120 kWh</li></ul>">
+                        Ver especificaciones
+                    </button>
+                    <button class="btn btn-success comprar" data-carro="Rimac Nevera">Comprar</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARRO 4 -->
+        <div class="col-md-4">
+            <div class="card text-center">
+                <img src="https://www.mvpmiami.com/wp-content/uploads/2019/01/504EDF2D-AB58-485D-B714-F9E89A9152BF.jpeg" alt="Lamborghini Uracan">
+                <div class="card-body">
+                    <h5 class="card-title">Lamborghini Uracan</h5>
+                    <p class="text-success fw-bold">$250,000 USD</p>
+                    <button class="btn btn-primary ver-info" data-titulo="Lamborghini Uracan" data-info="<ul class='list-unstyled'><li><strong>Motor:</strong> V10 5.2L</li><li><strong>Potencia:</strong> 640 HP</li><li><strong>Aceleración 0-100 km/h:</strong> 2.9s</li><li><strong>Velocidad máxima:</strong> 325 km/h</li><li><strong>Transmisión:</strong> Automática 7 velocidades</li><li><strong>Tracción:</strong> Trasera</li></ul>">
+                        Ver especificaciones
+                    </button>
+                    <button class="btn btn-success comprar" data-carro="Lamborghini Uracan">Comprar</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARRO 5 -->
+        <div class="col-md-4">
+            <div class="card text-center">
+                <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a" alt="Porsche 911 GT3 RS">
+                <div class="card-body">
+                    <h5 class="card-title">Porsche 911 GT3 RS</h5>
+                    <p class="text-success fw-bold">$200,000 USD</p>
+                    <button class="btn btn-primary ver-info" data-titulo="Porsche 911 GT3 RS" data-info="<ul class='list-unstyled'><li><strong>Motor:</strong> Boxer 4.0L</li><li><strong>Potencia:</strong> 520 HP</li><li><strong>Aceleración 0-100 km/h:</strong> 3.2s</li><li><strong>Velocidad máxima:</strong> 310 km/h</li><li><strong>Transmisión:</strong> PDK 7 velocidades</li><li><strong>Tracción:</strong> Trasera</li></ul>">
+                        Ver especificaciones
+                    </button>
+                    <button class="btn btn-success comprar" data-carro="Porsche 911 GT3 RS">Comprar</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARRO 6 -->
+        <div class="col-md-4">
+            <div class="card text-center">
+                <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888" alt="Ferrari LaFerrari">
+                <div class="card-body">
+                    <h5 class="card-title">Ferrari LaFerrari</h5>
+                    <p class="text-success fw-bold">$1,500,000 USD</p>
+                    <button class="btn btn-primary ver-info" data-titulo="Ferrari LaFerrari" data-info="<ul class='list-unstyled'><li><strong>Motor:</strong> V12 Híbrido</li><li><strong>Potencia:</strong> 986 HP</li><li><strong>Aceleración 0-100 km/h:</strong> 2.4s</li><li><strong>Velocidad máxima:</strong> 350 km/h</li><li><strong>Edición:</strong> Limitada</li><li><strong>Producción:</strong> 499 unidades</li></ul>">
+                        Ver especificaciones
+                    </button>
+                    <button class="btn btn-success comprar" data-carro="Ferrari LaFerrari">Comprar</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARRO 7 -->
+        <div class="col-md-4">
+            <div class="card text-center">
+                <img src="https://mediapool.bmwgroup.com/cache/P9/202405/P90551010/P90551010-the-new-bmw-m3-sedan-05-2024-2000px.jpg" alt="BMW M3">
+                <div class="card-body">
+                    <h5 class="card-title">BMW M3</h5>
+                    <p class="text-success fw-bold">$70,000 USD</p>
+                    <button class="btn btn-primary ver-info" data-titulo="BMW M3" data-info="<ul class='list-unstyled'><li><strong>Motor:</strong> 3.0L Twin-Turbo I6</li><li><strong>Potencia:</strong> 473 HP</li><li><strong>Aceleración 0-100 km/h:</strong> 4.1s</li><li><strong>Velocidad máxima:</strong> 290 km/h</li><li><strong>Transmisión:</strong> Automática 8 velocidades</li><li><strong>Tracción:</strong> Trasera</li></ul>">
+                        Ver especificaciones
+                    </button>
+                    <button class="btn btn-success comprar" data-carro="BMW M3">Comprar</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARRO 8 -->
+        <div class="col-md-4">
+            <div class="card text-center">
+                <img src="https://cdn.motor1.com/images/mgl/NG8yrn/s1/bmw-m4-kith-1.jpg" alt="BMW M4">
+                <div class="card-body">
+                    <h5 class="card-title">BMW M4</h5>
+                    <p class="text-success fw-bold">$75,000 USD</p>
+                    <button class="btn btn-primary ver-info" data-titulo="BMW M4" data-info="<ul class='list-unstyled'><li><strong>Motor:</strong> 3.0L Twin-Turbo I6</li><li><strong>Potencia:</strong> 503 HP</li><li><strong>Aceleración 0-100 km/h:</strong> 3.9s</li><li><strong>Velocidad máxima:</strong> 290 km/h</li><li><strong>Transmisión:</strong> Automática 8 velocidades</li><li><strong>Tracción:</strong> Trasera</li></ul>">
+                        Ver especificaciones
+                    </button>
+                    <button class="btn btn-success comprar" data-carro="BMW M4">Comprar</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARRO 9 -->
+        <div class="col-md-4">
+            <div class="card text-center">
+                <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6" alt="Audi RS6">
+                <div class="card-body">
+                    <h5 class="card-title">Audi RS6</h5>
+                    <p class="text-success fw-bold">$120,000 USD</p>
+                    <button class="btn btn-primary ver-info" data-titulo="Audi RS6" data-info="<ul class='list-unstyled'><li><strong>Motor:</strong> 4.0L V8 Twin-Turbo</li><li><strong>Potencia:</strong> 591 HP</li><li><strong>Aceleración 0-100 km/h:</strong> 3.6s</li><li><strong>Velocidad máxima:</strong> 305 km/h</li><li><strong>Transmisión:</strong> Automática 8 velocidades</li><li><strong>Tracción:</strong> Integral</li></ul>">
+                        Ver especificaciones
+                    </button>
+                    <button class="btn btn-success comprar" data-carro="Audi RS6">Comprar</button>
+                </div>
+            </div>
+        </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="precios" class="container my-5">
+    <h2 class="text-center mb-4">Precios de Carros</h2>
+    <div class="table-responsive">
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Modelo</th>
+                    <th>Precio</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Ferrari 488 Spider</td>
+                    <td>$330,000 USD</td>
+                </tr>
+                <tr>
+                    <td>Porsche Panamera</td>
+                    <td>$95,000 USD</td>
+                </tr>
+                <tr>
+                    <td>Rimac Nevera</td>
+                    <td>$55,000 USD</td>
+                </tr>
+                <tr>
+                    <td>Lamborghini Uracan</td>
+                    <td>$250,000 USD</td>
+                </tr>
+                <tr>
+                    <td>Porsche 911 GT3 RS</td>
+                    <td>$200,000 USD</td>
+                </tr>
+                <tr>
+                    <td>Ferrari LaFerrari</td>
+                    <td>$1,500,000 USD</td>
+                </tr>
+                <tr>
+                    <td>BMW M3</td>
+                    <td>$70,000 USD</td>
+                </tr>
+                <tr>
+                    <td>BMW M4</td>
+                    <td>$75,000 USD</td>
+                </tr>
+                <tr>
+                    <td>Audi RS6</td>
+                    <td>$120,000 USD</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<!-- Subastas Section -->
+<section id="subastas" class="py-5 bg-gradient-primary">
+    <div class="container">
+        <div class="row text-center mb-5">
+            <div class="col-12">
+                <h2 class="display-5 fw-bold text-white mb-3">Subastas Exclusivas</h2>
+                <p class="lead text-white-50 mb-4">Participa en nuestras subastas premium y encuentra oportunidades únicas</p>
+                <div class="countdown-timer bg-white rounded-pill p-3 d-inline-block">
+                    <span class="fw-bold text-primary">Próxima subasta en: </span>
+                    <span id="countdown" class="fw-bold text-danger">02:15:45:30</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <!-- Subasta 1 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card subasta-card h-100 border-0 shadow-lg">
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888" alt="Ferrari LaFerrari" class="card-img-top">
+                        <div class="badge-urgente">¡Últimas horas!</div>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Ferrari LaFerrari</h5>
+                        <p class="text-muted small mb-2">2021 • 986 HP • Híbrido</p>
+                        <div class="precio-actual mb-3">
+                            <span class="fw-bold fs-5 text-success">$1,200,000</span>
+                            <small class="text-muted ms-2">Puja actual</small>
+                        </div>
+                        <div class="puja-info mb-3">
+                            <small class="text-muted d-block">Pujas: 24</small>
+                            <small class="text-muted d-block">Tiempo restante: 2h 15m</small>
+                        </div>
+                        <button class="btn btn-primary w-100 pujar-btn" data-carro="Ferrari LaFerrari">
+                            <i class="fas fa-gavel me-2"></i>Pujar Ahora
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Subasta 2 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card subasta-card h-100 border-0 shadow-lg">
+                    <div class="position-relative">
+                        <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a" alt="Porsche 911 GT3 RS" class="card-img-top">
+                        <div class="badge-nuevo">Nuevo</div>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Porsche 911 GT3 RS</h5>
+                        <p class="text-muted small mb-2">2023 • 520 HP • Deportivo</p>
+                        <div class="precio-actual mb-3">
+                            <span class="fw-bold fs-5 text-success">$180,000</span>
+                            <small class="text-muted ms-2">Puja actual</small>
+                        </div>
+                        <div class="puja-info mb-3">
+                            <small class="text-muted d-block">Pujas: 18</small>
+                            <small class="text-muted d-block">Tiempo restante: 4h 30m</small>
+                        </div>
+                        <button class="btn btn-primary w-100 pujar-btn" data-carro="Porsche 911 GT3 RS">
+                            <i class="fas fa-gavel me-2"></i>Pujar Ahora
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Subasta 3 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="card subasta-card h-100 border-0 shadow-lg">
+                    <div class="position-relative">
+                        <img src="https://cdn.motor1.com/images/mgl/NG8yrn/s1/bmw-m4-kith-1.jpg" alt="BMW M4" class="card-img-top">
+                        <div class="badge-popular">Popular</div>
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">BMW M4 Competition</h5>
+                        <p class="text-muted small mb-2">2022 • 503 HP • Coupé</p>
+                        <div class="precio-actual mb-3">
+                            <span class="fw-bold fs-5 text-success">$65,000</span>
+                            <small class="text-muted ms-2">Puja actual</small>
+                        </div>
+                        <div class="puja-info mb-3">
+                            <small class="text-muted d-block">Pujas: 31</small>
+                            <small class="text-muted d-block">Tiempo restante: 6h 45m</small>
+                        </div>
+                        <button class="btn btn-primary w-100 pujar-btn" data-carro="BMW M4 Competition">
+                            <i class="fas fa-gavel me-2"></i>Pujar Ahora
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-5">
+            <button class="btn btn-outline-light btn-lg">
+                <i class="fas fa-list me-2"></i>Ver Todas las Subastas
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section id="testimonios" class="py-5 bg-dark text-white">
+    <div class="container">
+        <div class="row text-center mb-5">
+            <div class="col-12">
+                <h2 class="display-5 fw-bold">Testimonios de Clientes</h2>
+                <p class="lead">Lo que dicen nuestros clientes satisfechos</p>
+            </div>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card bg-light text-dark h-100 border-0">
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <p class="card-text">"Excelente servicio y asesoramiento. Encontré el auto perfecto para mí con la ayuda de su equipo profesional."</p>
+                        <div class="d-flex align-items-center">
+                            <div class="me-3">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop&crop=face" alt="Cliente" class="rounded-circle">
+                            </div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">Carlos Rodríguez</h6>
+                                <small class="text-muted">Empresario</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card bg-light text-dark h-100 border-0">
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <p class="card-text">"La financiación fue perfecta y el proceso de compra fue muy sencillo. Recomiendo totalmente Galería Profesional de Autos de Lujo."</p>
+                        <div class="d-flex align-items-center">
+                            <div class="me-3">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=50&h=50&fit=crop&crop=face" alt="Cliente" class="rounded-circle">
+                            </div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">María González</h6>
+                                <small class="text-muted">Abogada</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card bg-light text-dark h-100 border-0">
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <p class="card-text">"Vehículos de primera calidad y un servicio post-venta excepcional. Mi experiencia ha sido inmejorable."</p>
+                        <div class="d-flex align-items-center">
+                            <div class="me-3">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=50&h=50&fit=crop&crop=face" alt="Cliente" class="rounded-circle">
+                            </div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">Juan Pérez</h6>
+                                <small class="text-muted">Médico</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contacto" class="container my-5">
+    <h2 class="text-center mb-4">Contacto</h2>
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <form id="contactForm">
+                <div class="mb-3">
+                    <label for="nombre" class="form-label">Nombre</label>
+                    <input type="text" class="form-control" id="nombre" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" required>
+                </div>
+                <div class="mb-3">
+                    <label for="mensaje" class="form-label">Mensaje</label>
+                    <textarea class="form-control" id="mensaje" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Enviar</button>
+            </form>
+        </div>
+    </div>
+</section>
+<div class="modal fade" id="infoModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="titulo"></h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="descripcion"></div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="paymentModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Método de Pago</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form id="paymentForm">
+                    <div class="mb-3">
+                        <label for="cardName" class="form-label">Nombre en la Tarjeta</label>
+                        <input type="text" class="form-control" id="cardName" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="cardNumber" class="form-label">Número de Tarjeta</label>
+                        <input type="text" class="form-control" id="cardNumber" required>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="expiry" class="form-label">Fecha de Expiración</label>
+                            <input type="text" class="form-control" id="expiry" placeholder="MM/YY" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="cvv" class="form-label">CVV</label>
+                            <input type="text" class="form-control" id="cvv" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-success">Pagar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="bg-dark text-white py-5">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <h5 class="fw-bold mb-3">Galería Profesional de Autos de Lujo</h5>
+                <p class="text-muted">Tu destino confiable para vehículos de lujo. Ofrecemos calidad, servicio y confianza en cada transacción.</p>
+                <div class="d-flex">
+                    <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <h5 class="fw-bold mb-3">Enlaces Rápidos</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="#inicio" class="text-muted text-decoration-none">Inicio</a></li>
+                    <li class="mb-2"><a href="#servicios" class="text-muted text-decoration-none">Servicios</a></li>
+                    <li class="mb-2"><a href="#carros" class="text-muted text-decoration-none">Vehículos</a></li>
+                    <li class="mb-2"><a href="#contacto" class="text-muted text-decoration-none">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4">
+                <h5 class="fw-bold mb-3">Información de Contacto</h5>
+                <p class="text-muted mb-2"><i class="fas fa-map-marker-alt me-2"></i>Av. Principal 123, Ciudad</p>
+                <p class="text-muted mb-2"><i class="fas fa-phone me-2"></i>+1 (555) 123-4567</p>
+                <p class="text-muted mb-2"><i class="fas fa-envelope me-2"></i>info@carrospremium.com</p>
+                <p class="text-muted"><i class="fas fa-clock me-2"></i>Lun - Vie: 9:00 - 18:00</p>
+            </div>
+        </div>
+        <hr class="my-4">
+        <div class="row">
+            <div class="col-md-6">
+                <p class="text-muted mb-0">&copy; 2026 Galería Profesional de Autos de Lujo. Todos los derechos reservados.</p>
+            </div>
+            <div class="col-md-6 text-end">
+                <a href="#" class="text-muted text-decoration-none me-3">Política de Privacidad</a>
+                <a href="#" class="text-muted text-decoration-none">Términos de Servicio</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
